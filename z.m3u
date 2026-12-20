@@ -113,8 +113,7 @@ https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/tracks-v1a1/mo
 
 
 #EXTINF:-1 tvg-chno="32" tvg-id="tlc" group-title="Развлекательные",TLC
-http://stream.mcquack.net/168/tracks-v1a1/mono.ts.m3u8
-#https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=tWN8TKJmVtwWzDXYN42N-A&e=2092479481&scheme=https
+https://iptvrusz.s.gy/TLC.m3u8
 
 #EXTINF:-1 tvg-chno="33" tvg-id="che" group-title="Развлекательные",Че
 #EXTVLCOPT:http-user-agent=HlsWinkPlayer
@@ -501,14 +500,14 @@ https://iptvrusz.s.gy/GulliGirl.m3u8
 #EXTINF:-1 tvg-chno="212" tvg-id="smiletv" group-title="👶 ДЕТСКИЕ",Смайл ТВ
 https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="129" tvg-id="ducktv" group-title="👶 ДЕТСКИЕ",Мульт Развивайка
-rtmp://vkvsd163.okcdn.ru/playback/9617415285537?stkn=7rG8jAJ_-nsgBzwhMK0YMXnxU1lCKkv9ovPNX2TNniYZq7NsMZGTGN8xMQH1FHtYphA4-vhgtOs&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
+# tvg-chno="129" tvg-id="ducktv" group-title="👶 ДЕТСКИЕ",Мульт Развивайка
+# rtmp://vkvsd163.okcdn.ru/playback/9617415285537?stkn=7rG8jAJ_-nsgBzwhMK0YMXnxU1lCKkv9ovPNX2TNniYZq7NsMZGTGN8xMQH1FHtYphA4-vhgtOs&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:-1 tvg-chno="137" tvg-id="mult-muzyka" group-title="👶 ДЕТСКИЕ",Мульт и музыка
-http://31.210.208.171:8080/mult_i_muzika/index.m3u8?token=+W2MSER
+#EXTINF:-1 tvg-chno="137" tvg-id="mult-muzyka" group-title="👶 ДЕТСКИЕ",Мультимузыка
+https://iptvrusz.s.gy/Multimuzyka.m3u8
 
 #EXTINF:-1 tvg-chno="212" tvg-id="v-gostyakh-u-skazki" group-title="👶 ДЕТСКИЕ",В Гостях у Сказки
-https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8
+https://iptvrusz.s.gy/VGostyakhuSkazki.m3u8
 
 #EXTINF:-1 tvg-chno="138" tvg-id="radost-moya" group-title="👶 ДЕТСКИЕ",Радость Моя
 https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
