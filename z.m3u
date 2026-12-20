@@ -135,18 +135,6 @@ https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-chno="38" tvg-id="2x2" group-title="Развлекательные",2x2
 https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8
 
-#EXTINF:-1 tvg-chno="39" tvg-id="kuhnya" group-title="Развлекательные",Кухня
-http://mfe02.cliptv.az/dash/Kuxnya_TV_SDlao150.ism/playlist.mpd
-
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="http://i122.fastpic.org/big/2023/0903/dd/885ed8503262c3f3db6024c1983246dd.png" group-title="Развлекательные", Кулинар ТВ
-https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
-
-#EXTINF:-1 tvg-chno="40" tvg-id="kuhnya" group-title="Развлекательные",Food Time HD
-http://stream.mcquack.net/216/index.m3u8
-
-#EXTINF:-1 tvg-chno="41" tvg-id="kuhnya" group-title="Развлекательные",Еда
-http://93.84.115.174:10181/edahd
-
 #EXTINF:-1 tvg-chno="42" tvg-id="telekafe" group-title="Развлекательные",Телекафе
 http://195.64.140.147:10026/26
 
@@ -384,7 +372,19 @@ https://kino.zunotv.workers.dev/pervyy_kosmicheskiy_hd/index.m3u8
 
 
 
-# --- 🎣🏹 ХОББИ И УВЛЕЧЕНИЯ ---
+# --- 🎣🏹👩🏻‍🍳👩🏻‍🌾 ХОББИ И УВЛЕЧЕНИЯ ---
+#EXTINF:-1 tvg-chno="39" tvg-id="kuhnya" group-title="🎣🏹 ХОББИ И УВЛЕЧЕНИЯ",Кухня
+http://mfe02.cliptv.az/dash/Kuxnya_TV_SDlao150.ism/playlist.mpd
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="http://i122.fastpic.org/big/2023/0903/dd/885ed8503262c3f3db6024c1983246dd.png" group-title="🎣🏹 ХОББИ И УВЛЕЧЕНИЯ", Кулинар ТВ
+https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
+
+#EXTINF:-1 tvg-chno="40" tvg-id="kuhnya" group-title="🎣🏹 ХОББИ И УВЛЕЧЕНИЯ",Food Time HD
+http://stream.mcquack.net/216/index.m3u8
+
+#EXTINF:-1 tvg-chno="41" tvg-id="kuhnya" group-title="🎣🏹 ХОББИ И УВЛЕЧЕНИЯ",Еда
+https://iptvrusz.s.gy/Eda.m3u8
+
 #EXTINF:-1 tvg-chno="106" tvg-id="ohota-rybalka" group-title="🎣🏹 ХОББИ И УВЛЕЧЕНИЯ",Охота и рыбалка
 http://195.64.140.147:10039/39
 
