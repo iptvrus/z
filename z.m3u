@@ -480,7 +480,8 @@ https://iptvrusz.s.gy/Mult.m3u8
 https://iptvrusz.s.gy/Multilandiya.m3u8
 
 #EXTINF:-1 tvg-chno="208" tvg-id="ani" group-title="👶 ДЕТСКИЕ",Ani
-http://31.210.208.171:8080/ani/index.m3u8?token=+W2MSER
+https://iptvrusz.s.gy/Ani.m3u8
+#http://31.210.208.171:8080/ani/index.m3u8?token=+W2MSER
 
 #EXTINF:-1 tvg-chno="211" tvg-id="sts-kids" group-title="👶 ДЕТСКИЕ",СТС Kids
 https://iptvrusz.s.gy/CTCKids.m3u8
