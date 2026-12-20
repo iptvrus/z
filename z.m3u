@@ -430,7 +430,7 @@ https://stream8.cinerama.uz/1044/tracks-v1a1/mono.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 http://kinowalk.hopto.org/foxkids_remastered_live
 
-#EXTINF:-1 tvg-chno="208" tvg-id="jetix" group-title="👶 ДЕТСКИЕ",JTX Online
+#EXTINF:-1 tvg-chno="208" tvg-id="jetix" tvg-logo="https://jtx-online.ru/JTX.png" group-title="👶 ДЕТСКИЕ",JTX Online
 https://live.jtx-online.ru/memfs/e30ea533-4abf-4a88-91bc-73744ecfd06f.m3u8
 
 #EXTINF:-1 tvg-chno="208" tvg-id="disney" group-title="👶 ДЕТСКИЕ",Disney
@@ -439,7 +439,7 @@ http://kinowalk.hopto.org/kanaldisneyonline_live
 #EXTINF:-1 tvg-chno="208" tvg-id="disneyxD" group-title="👶 ДЕТСКИЕ",DisneyXD
 http://kinowalk.hopto.org/disneyxdvip_live
 
-#EXTINF:-1 tvg-chno="209" tvg-id="cartoon-classics" group-title="👶 ДЕТСКИЕ",Картун
+#EXTINF:-1 tvg-chno="209" tvg-id="cartoon-classics" group-title="👶 ДЕТСКИЕ",Cartoon Classics
 https://iptvrusz.s.gy/CartoonClassics.m3u8
 
 #EXTINF:-1 tvg-chno="209" tvg-id="chip-n-dale" group-title="👶 ДЕТСКИЕ",Чип и Дейл 
