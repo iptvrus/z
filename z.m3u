@@ -1,5 +1,9 @@
 #EXTM3U
 
+# --- ИНФО ---
+#EXTINF:-1 tvg-chno="00" group-title="❗❗❗ ИНФО",ОБНОВЛЕНИЕ: 22.12.2026г 00:00 
+https://iptvrus.github.io/z/info.mp4
+
 # --- ФЕДЕРАЛЬНЫЕ / ЭФИРНЫЕ ---
 #EXTINF:-1 tvg-chno="1" tvg-id="pervy" group-title="ФЕДЕРАЛЬНЫЕ",Первый канал 
 #EXTVLCOPT:http-user-agent=HlsWinkPlayer
@@ -1061,43 +1065,28 @@ http://moymir.ru/hls/onair.m3u8
 
 
 # --- ЗЕРКАЛО ИЛИ ТЕСТ ---
+#EXTINF:-1 group-title="🎞️ ЗЕРКАЛО",SeleCaoTV Фильмы (зеркало)
+http://hls.goodgame.ru/hls/163253.m3u8
+
+#EXTINF:-1 group-title="🎞️ ЗЕРКАЛО",SeleCaoTV Сериалы (зеркало)
+http://hls.goodgame.ru/hls/157269.m3u8
+
+#EXTINF:-1 tvg-chno="217" tvg-logo="https://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" tvg-id="selecao-filmy" group-title="🎞️ ЗЕРКАЛО",SeleCaoTV Фильмы (зеркало 2 лагает)
+https://live20.bozztv.com/akamaissh101/ssh101/kucunucum9ym9y/chunks.m3u8
+
+#EXTINF:-1 tvg-chno="218" tvg-logo="https://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" tvg-id="no_epg_cinema" group-title="🎞️ ЗЕРКАЛО",SeleCaoTV Сериалы (зеркало 2 лагает)
+https://live20.bozztv.com/akamaissh101/ssh101/esperanza/chunks.m3u8
+
 #EXTINF:-1 tvg-id="selecao-filmy" tvg-logo="https://kino-stream.online/logo/SeleCaoTV.png" group-title="🎞️ ЗЕРКАЛО", SeleCaoTV Фильмы (зеркало 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 YaBrowser/25.2.0.0 Safari/537.36
-#rtmp://vkvsd50.okcdn.ru/playback/7451172678442?stkn=JspYoYF2YFuNOYm4A91ErAt5brgMbfSyXL8SpfnXfKeyMPvd_gFAFhnyCJ5h_pt6Zzb68-vEbwM&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
+rtmp://vkvsd50.okcdn.ru/playback/7451172678442?stkn=JspYoYF2YFuNOYm4A91ErAt5brgMbfSyXL8SpfnXfKeyMPvd_gFAFhnyCJ5h_pt6Zzb68-vEbwM&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
 #EXTINF:-1 tvg-id="selecao-serials" tvg-logo="https://kino-stream.online/logo/SeleCaoTV.png" group-title="🎞️ ЗЕРКАЛО", SeleCaoTV Сериалы (зеркало 1)
 #EXTVLCOPT:http-user-agent=https://oauth.vk.com/ token?scope
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 YaBrowser/25.2.0.0 Safari/537.36
-#rtmp://vkvsd259.okcdn.ru/playback/8022010243907?stkn=XxnMG-Vfkr05g5wTi8O636VM8-EWvNcuYlfTGF6DGRSG2vcMGtr83CSg5bTckq27GDAkuzBlNjU&uid=0&sp=uid,sp&sig=vlibqm4nyu
-
-#EXTINF:-1 tvg-chno="217" tvg-logo="https://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" tvg-id="selecao-filmy" group-title="🎞️ ЗЕРКАЛО",SeleCaoTV Фильмы (зеркало 2 лагает)
-#https://live20.bozztv.com/akamaissh101/ssh101/kucunucum9ym9y/chunks.m3u8
-
-#EXTINF:-1 tvg-chno="218" tvg-logo="https://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" tvg-id="no_epg_cinema" group-title="🎞️ ЗЕРКАЛО",SeleCaoTV Сериалы (зеркало 2 лагает)
-#https://live20.bozztv.com/akamaissh101/ssh101/esperanza/chunks.m3u8
-
-#EXTINF:-1 tvg-chno="217" tvg-logo="https://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" tvg-id="selecao-filmy" group-title="🎞️ ЗЕРКАЛО",SeleCaoTV Фильмы (ТЕСТ1 не работает)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
-#EXTVLCOPT:http-referrer=https://goodgame.ru
-#http://195.9.195.3:8080/hls/163253.m3u8
-
-#EXTINF:-1 tvg-chno="218" tvg-logo="https://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" tvg-id="no_epg_cinema" group-title="🎞️ ЗЕРКАЛО",SeleCaoTV Сериалы (ТЕСТ1 не работает)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
-#EXTVLCOPT:http-referrer=https://goodgame.ru
-#http://195.9.195.3:8080/hls/157269.m3u8
-
-#EXTINF:-1 group-title="🎞️ ЗЕРКАЛО",SeleCaoTV Фильмы (зеркало 3)
-#EXTVLCOPT:http-user-agent=Donate BTC bc1q2zucynhgqfznfhk48r6ewlmk55z5sw38mqaffe
-http://hls.goodgame.ru/hls/163253.m3u8
-
-#EXTINF:-1 group-title="🎞️ ЗЕРКАЛО",SeleCaoTV Сериалы (зеркало 3)
-#EXTVLCOPT:http-user-agent=Donate BTC bc1q2zucynhgqfznfhk48r6ewlmk55z5sw38mqaffe
-http://hls.goodgame.ru/hls/157269.m3u8
+rtmp://vkvsd259.okcdn.ru/playback/8022010243907?stkn=XxnMG-Vfkr05g5wTi8O636VM8-EWvNcuYlfTGF6DGRSG2vcMGtr83CSg5bTckq27GDAkuzBlNjU&uid=0&sp=uid,sp&sig=vlibqm4nyu
 
 
 
-# --- ИНФО ---
-#EXTINF:-1 tvg-chno="00" group-title="❗❗❗ ИНФО",ОБНОВЛЕНИЕ: 20.10.2026г 13:54 
-https://iptvrus.github.io/z/info.mp4
 
 
