@@ -780,6 +780,7 @@ https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFX
 
 
 # --- КИНОЗАЛЫ KinoWalk  ---
+# ---TOP---
 #EXTINF:-1  tvg-id="selecao-filmy" tvg-logo="https://kino-stream.online/logo/SeleCaoTV.png" group-title="🎞️ Кинозалы",SeleCaoTV Фильмы 
 #http://kinowalk.hopto.org/selecaotv_live
 http://hls.goodgame.ru/hls/163253.m3u8
@@ -788,32 +789,29 @@ http://hls.goodgame.ru/hls/163253.m3u8
 #http://kinowalk.hopto.org/selecaotv1_live
 http://hls.goodgame.ru/hls/157269.m3u8
 
-#EXTINF:-1 tvg-id="movietoper" tvg-logo="https://goodgame.ru/files/avatars/av_1676704_9wc1.jpg" group-title="🎞️ Кинозалы",MovieToper
-http://kinowalk.hopto.org/movietoper_live
-
-#EXTINF:-1 tvg-id="kinononstop" tvg-logo="https://images.live.vkvideo.ru/user/31319363/avatar?change_time=1771434873&croped=1&mh=140&mw=140" group-title="🎞️ Кинозалы", КиноНонСтоп
-http://kinowalk.hopto.org/nonestopmovie_live
-
 #EXTINF:-1 tvg-id="kinowalk" tvg-logo="https://i.imgur.com/Z7BXnPQ.png" group-title="🎞️ Кинозалы",KinoWalk 
 http://kinowalk.hopto.org/kinowalk_live
 
-#EXTINF:-1 tvg-id="kinolampa" tvg-name="kinolampa" tvg-logo="https://images.live.vkplay.ru/user/18921611/avatar?change_time=1714646402&croped=1&mh=140&mw=140" group-title="🎞️ Кинозалы",KinoLampa
-http://kinowalk.hopto.org/kinolampa_live
+#EXTINF:-1 tvg-id="movietoper" tvg-logo="https://goodgame.ru/files/avatars/av_1676704_9wc1.jpg" group-title="🎞️ Кинозалы",MovieToper
+http://kinowalk.hopto.org/movietoper_live
 
 #EXTINF:-1 tvg-id="kinomix-yurich" tvg-logo="https://i.imgur.com/iu3SbGG.png" group-title="🎞️ Кинозалы",KinoMix Юрич
 http://kinowalk.hopto.org/yurich_kinomix_live
 
-#EXTINF:-1 tvg-id="kinojam" tvg-logo="https://i.postimg.cc/ZK8brxhb/Kino-Jam.png" group-title="🎞️ Кинозалы",KinoJam
-http://kinowalk.hopto.org/kinojam_live
+#EXTINF:-1 tvg-id="kinomix-yurich" tvg-logo="" group-title="🎞️ Кинозалы",CherTV Заруба & KinoMix Юрич
+http://kinowalk.hopto.org/dak3767_live
 
-#EXTINF:-1 tvg-id="49811" tvg-logo="https://i.imgur.com/WUNc721.png" group-title="🎞️ Кинозалы",Scripach TV
-http://kinowalk.hopto.org/scripachtv_live
+#EXTINF:-1 tvg-id="kinomix-yurich" tvg-logo="" group-title="🎞️ Кинозалы",Всё в Одном
+http://kinowalk.hopto.org/vb-all-in-one_live
 
-#EXTINF:-1 tvg-id="soloink" tvg-logo="https://kinowalk.hopto.org/web/image/218/128x128?unique=2026-02-24%2017:40:47.422997&access_token=f67f6256-bd3e-439b-93fd-6a635aa57fd4" group-title="🎞️ Кинозалы", Solo ink
-http://kinowalk.hopto.org/soloink_live
+#EXTINF:-1 tvg-id="kinomix-yurich" tvg-logo="" group-title="🎞️ Кинозалы",KinoLive24
+http://kinowalk.hopto.org/kinolive24_live
 
-#EXTINF:-1 tvg-id="49811" tvg-logo="https://images.live.vkvideo.ru/user/29545720/avatar?change_time=1760619525&croped=1&mh=140&mw=140" group-title="🎞️ Кинозалы",Малдер Мегахит HD
-http://kinowalk.hopto.org/maldrvsetv_live
+#EXTINF:-1 tvg-name="Video_Prokat" tvg-logo="https://images.live.vkplay.ru/user/18142699/avatar?change_time=1696376813&croped=1&mh=140&mw=140 group-title="🎞️ Кинозалы"",Video Prokat
+http://kinowalk.hopto.org/video_prokat_live
+
+#EXTINF:-1 tvg-name="VideoArsenal" tvg-logo="https://i.postimg.cc/MTw7GvDw/Video-Arsenal.png" group-title="🎞️ Кинозалы",VideoArsenal
+http://kinowalk.hopto.org/videoarsenal_live
 
 #EXTINF:-1 tvg-name="TimeToHorror" tvg-logo="https://images.live.vkvideo.ru/user/18457974/avatar?change_time=1758279827&croped=1&mh=140&mw=140" group-title="🎞️ Кинозалы",TimeToHorror
 http://kinowalk.hopto.org/timetohorror_live
@@ -827,23 +825,53 @@ http://kinowalk.hopto.org/blockbusterstime_live
 #EXTINF:-1 tvg-name="Cinema Time" tvg-logo="https://images.live.vkvideo.ru/user/23803295/avatar?change_time=1767804459&croped=1&mh=140&mw=140" group-title="🎞️ Кинозалы",Cinema Time
 http://kinowalk.hopto.org/cinematime_live
 
-#EXTINF:-1 tvg-name="VideoArsenal" tvg-logo="https://i.postimg.cc/MTw7GvDw/Video-Arsenal.png" group-title="🎞️ Кинозалы",VideoArsenal
-http://kinowalk.hopto.org/videoarsenal_live
-
-#EXTINF:-1 tvg-name="Video Channel" tvg-logo="https://images.live.vkvideo.ru/user/20737705/avatar?change_time=1746958066&croped=1&mh=140&mw=140" group-title="🎞️ Кинозалы",Video Channel
-http://kinowalk.hopto.org/video_channel_live
-
-#EXTINF:-1 tvg-name="Video_Prokat" tvg-logo="https://images.live.vkplay.ru/user/18142699/avatar?change_time=1696376813&croped=1&mh=140&mw=140 group-title="🎞️ Кинозалы"",Video Prokat
-http://kinowalk.hopto.org/video_prokat_live
-
-#EXTINF:-1 tvg-name="Video Serial" tvg-logo="https://images.live.vkvideo.ru/user/20737705/avatar?change_time=1746958066&croped=1&mh=140&mw=140" group-title="🎞️ Кинозалы",Video Serial
-http://kinowalk.hopto.org/video_serial_live
+#EXTINF:-1 tvg-id="kinolampa" tvg-name="kinolampa" tvg-logo="https://images.live.vkplay.ru/user/18921611/avatar?change_time=1714646402&croped=1&mh=140&mw=140" group-title="🎞️ Кинозалы",KinoLampa
+http://kinowalk.hopto.org/kinolampa_live
 
 #EXTINF:-1 tvg-name="VHS Forever" tvg-logo="https://images.live.vkplay.ru/user/19154240/avatar?change_time=1720968476&croped=1&mh=140&mw=140" group-title="🎞️ Кинозалы",VHS Forever
 http://kinowalk.hopto.org/vhs-forever_live
 
+#EXTINF:-1 tvg-name="VHS Forever" tvg-logo="" group-title="🎞️ Кинозалы",ВИДЕОКАССЕТА
+http://kinowalk.hopto.org/vhs90e_live
+
+#EXTINF:-1 tvg-id="kinojam" tvg-logo="" group-title="🎞️ Кинозалы",Кладовая Фильмов
+http://kinowalk.hopto.org/skladfilm_live
+
+#EXTINF:-1 tvg-id="kinojam" tvg-logo="https://i.postimg.cc/ZK8brxhb/Kino-Jam.png" group-title="🎞️ Кинозалы",KinoJam
+http://kinowalk.hopto.org/kinojam_live
+
+#EXTINF:-1 tvg-id="49811" tvg-logo="https://i.imgur.com/WUNc721.png" group-title="🎞️ Кинозалы",Scripach TV
+http://kinowalk.hopto.org/scripachtv_live
+
+#EXTINF:-1 tvg-id="49811" tvg-logo="https://images.live.vkvideo.ru/user/29545720/avatar?change_time=1760619525&croped=1&mh=140&mw=140" group-title="🎞️ Кинозалы",Малдер Мегахит HD
+http://kinowalk.hopto.org/maldrvsetv_live
+
+#EXTINF:-1 tvg-name="VHS Forever" tvg-logo="" group-title="🎞️ Кинозалы",Фильмоскоп
+http://kinowalk.hopto.org/filmscope_live
+
+
+
+
+
+#EXTINF:-1 tvg-id="soloink" tvg-logo="https://kinowalk.hopto.org/web/image/218/128x128?unique=2026-02-24%2017:40:47.422997&access_token=f67f6256-bd3e-439b-93fd-6a635aa57fd4" group-title="🎞️ Кинозалы", Solo ink
+http://kinowalk.hopto.org/soloink_live
+
+
+#EXTINF:-1 tvg-name="Video Channel" tvg-logo="https://images.live.vkvideo.ru/user/20737705/avatar?change_time=1746958066&croped=1&mh=140&mw=140" group-title="🎞️ Кинозалы",Video Channel
+http://kinowalk.hopto.org/video_channel_live
+
+
+
+#EXTINF:-1 tvg-name="Video Serial" tvg-logo="https://images.live.vkvideo.ru/user/20737705/avatar?change_time=1746958066&croped=1&mh=140&mw=140" group-title="🎞️ Кинозалы",Video Serial
+http://kinowalk.hopto.org/video_serial_live
+
+
+
 #EXTINF:-1 tvg-name="Мы из 90-х" tvg-logo="https://images.live.vkvideo.ru/user/20495921/avatar?change_time=1742225886&croped=1&mh=140&mw=140" group-title="🎞️ Кинозалы",Мы из 90-х
 http://kinowalk.hopto.org/miiz90x_live
+
+
+
 
 #EXTINF:-1 tvg-name="Назад в СССР" tvg-logo="https://kinowalk.hopto.org/web/image/203/128x128?unique=2026-02-24%2017:40:47.422997&access_token=0b4aaf86-06ac-49d3-832e-1f54409ec935" group-title="🎞️ Кинозалы", Назад в СССР
 http://kinowalk.hopto.org/backtotheussr_live
@@ -1043,7 +1071,9 @@ http://kinowalk.hopto.org/kinomult_hd_live
 #EXTINF:-1 tvg-name="KinoБайт" tvg-logo="https://kinowalk.hopto.org/web/image/304/128x128?unique=2026-05-22%2010:24:18.918586&access_token=76622722-e4a5-47f9-9051-9cb2094204d7" group-title="🎞️ Кинозалы",KinoБайт
 http://kinowalk.hopto.org/moviebytes_live
 
-
+# ---BOTTOM---
+#EXTINF:-1 tvg-id="kinononstop" tvg-logo="https://images.live.vkvideo.ru/user/31319363/avatar?change_time=1771434873&croped=1&mh=140&mw=140" group-title="🎞️ Кинозалы", КиноНонСтоп
+http://kinowalk.hopto.org/nonestopmovie_live
 
 
 
